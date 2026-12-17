@@ -1,0 +1,52 @@
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+/*---------------------------- Body------------------- */
+
+body {
+    display: flex;
+    flex-direction: column;
+    background-color: var(--color-bg);
+    color: var(--color-body-text);
+    height: 100vh;
+}
+
+
+
+/*---------------------------Headings------------------ */
+h1,
+h2,
+h3,
+h4 {
+    font-family: var(--font-heading);
+    color: var(--color-headings);
+    margin-top: var(--space-3);
+    margin-bottom: calc(var(--space-1) / 2);
+}
+
+p {
+    display: flex;
+    flex-wrap: wrap;
+    font-size: var(--fs-p);
+    margin-top: var(--space-1);
+}
+
+/* nav {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: var(--space-4);
+} */
+/*---------------------------Images------------------ */
+
+
+
+/*
+p {
+    font-size: calc(var(--space-1) * 2.5);
+    display: flex;
+    flex-wrap: wrap;
+}*/

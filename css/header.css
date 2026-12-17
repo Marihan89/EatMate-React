@@ -1,0 +1,41 @@
+.topheader {
+    background-color: var(--color-bg);
+    display: flex;
+    height: 55px;
+    flex-shrink: 0;
+    align-items: stretch;
+    justify-content: space-between;
+    padding-top: 0;
+}
+
+.topheader a {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    justify-content: center;
+}
+.topheader button img {
+    width: 70px;
+    height: 100%;
+}
+
+#menuicon {
+    padding: 0;
+    border: 0;
+    background: none;
+}
+
+.header {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+.header img {
+    width: 100%;
+    border-radius: var(--radius-3);
+    background-color: var(--color-bg);
+}
+
+.heroheader {
+    background-color: var(--color-bg);
+}
